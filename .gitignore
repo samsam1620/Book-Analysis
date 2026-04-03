@@ -1,0 +1,17 @@
+# 1. Ignore the Data (Too big for GitHub)
+data/
+*.csv
+*.xlsx
+
+# 2. Ignore Python Junk (Cache files)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 3. Ignore Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# 4. Ignore Environment/Secret files
+.env
+venv/
+env/
