@@ -7,9 +7,9 @@ def load_and_combine_data():
     Takes a list of file paths, loads them, and concatenates them.
     Includes basic validation to ensure files exist.
     """
-    csv_df = pd.read_csv(r'C:\Users\Varun\Downloads\bookreviews\Book_Details.csv')
+    csv_df = pd.read_csv(r'data\Book_Details.csv')
 
-    conn = sql.connect(r'C:\Users\Varun\Downloads\bookreviews\book_reviews.db')
+    conn = sql.connect(r'data\book_reviews.db')
     query = 'SELECT * FROM book_reviews'
     db_df = pd.read_sql_query(query,conn)
     db_df['book_id'] = pd.to_numeric(db_df['book_id'], errors='coerce')
